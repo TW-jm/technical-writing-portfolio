@@ -46,3 +46,7 @@ This repository will include:
 ## Goal
 
 To become a Technical Writer who creates documentation that helps users understand technology quickly and confidently.
+
+## About Me
+
+-**I'm English Rookie who want to be Technical writer in the future.**
