@@ -49,4 +49,4 @@ To become a Technical Writer who creates documentation that helps users understa
 
 ## About Me
 
--**I'm English Rookie who want to be Technical writer in the future.**
+**I am an English Language & Literature major aspiring to become a Technical Writer.**
